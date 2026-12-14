@@ -15,7 +15,7 @@ Podeu fer-nos arribar comentaris o suggeriments de candidats per a l'any 2027 a 
 
 # Progrés de la llista
 
-3 encerts de 50 possibles, 6% (de moment)
+4 encerts de 50 possibles, 8% (de moment)
 
 # Llistes anteriors
 
@@ -52,7 +52,7 @@ Podeu fer-nos arribar comentaris o suggeriments de candidats per a l'any 2027 a 
 | 18 | [Jaume Figueras i Rabert](https://ca.wikipedia.org/wiki/Jaume_Figueras_i_Rabert)| 85 | Analista cinematogràfic |
 | 19 | [Eliseu Climent](https://ca.wikipedia.org/wiki/Eliseu_Climent_i_Corber%C3%A0)| 85 | Promotor cultural i venedor de subscripcions |
 | 20 | [Ramon Pelegero i Sanchis (Raimon)](https://ca.wikipedia.org/wiki/Raimon)| 85 | Músic i compositor |
-| 21 | [Pasqual Maragall i Mira](https://ca.wikipedia.org/wiki/Pasqual_Maragall_i_Mira)| 84 | President de Catalunya |
+| 21 |~~[Pasqual Maragall i Mira](https://ca.wikipedia.org/wiki/Pasqual_Maragall_i_Mira)~~|~~85~~|~~President de Catalunya~~|
 | 22 | [Isidre Fainé](https://ca.wikipedia.org/wiki/Isidre_Fain%C3%A9_i_Casas)| 83 | Directiu empresarial |
 | 23 | [Mònica Randall](https://ca.wikipedia.org/wiki/M%C3%B2nica_Randall)| 83 | Actriu |
 | 24 | [Maruja Torres](https://ca.wikipedia.org/wiki/Maruja_Torres)| 82 | Escriptora i periodista |
