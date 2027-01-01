@@ -72,7 +72,7 @@ Podeu fer-nos arribar comentaris o suggeriments de candidats per a l'any 2028 a 
 | 37 | [Josep Borrell i Fontelles](https://ca.wikipedia.org/wiki/Josep_Borrell_i_Fontelles)| 78 | Polític estafat amb informació privilegiada i de curiosa diplomàcia |
 | 38 | [Josep Maria Minguella i Llobet](https://ca.wikipedia.org/wiki/Josep_Maria_Minguella_i_Llobet)| 78 | Representant |
 | 39 | [Neus Soldevila Bartrina](https://ca.wikipedia.org/wiki/La_dol%C3%A7a_Neus)| 78 | Dolça |
-| 40 | [Sebastià d'Arbó](https://ca.wikipedia.org/wiki/Sebasti%C3%A0-Daniel_Arbon%C3%A9s_Subirats)| 78 | Periodista molt esotèric que no està lluny de l'Erich von Däniken que no podem posar a la llista |
+#N/A
 | 41 | [Francesc Andreu Sabadell](https://ca.wikipedia.org/wiki/M%C3%A0gic_Andreu)| 77 | És el millor |
 | 42 | [Salvador Alsius i Clavera](https://ca.wikipedia.org/wiki/Salvador_Alsius_i_Clavera)| 77 | Periodista |
 | 43 | [Juan Roig Alfonso](https://ca.wikipedia.org/wiki/Juan_Roig_Alfonso)| 76 | Empresari carni |
@@ -82,4 +82,4 @@ Podeu fer-nos arribar comentaris o suggeriments de candidats per a l'any 2028 a 
 | 47 | [Manuel Delgado Ruiz](https://ca.wikipedia.org/wiki/Manuel_Delgado_Ruiz)| 69 | Doctor en antropologia sense pèls a la llengua (ni al cap) |
 | 48 | [Eduardo Zaplana](https://ca.wikipedia.org/wiki/Eduardo_Zaplana_Hern%C3%A1ndez-Soro)| 69 | Polític i malalt terminal des del 2019 |
 | 49 | [Jordi Hurtado i Torres](https://ca.wikipedia.org/wiki/Jordi_Hurtado_i_Torres)| 68 | Actor i presentador. Immortal. O no |
-| 50 | [Eugeni Sallent i Garriga](https://ca.wikipedia.org/wiki/Eugeni_Sallent_i_Garriga)| 62 | Ell acabà amb Cinema 3, dictador de TV3 |
+| 50 | [Joan Vila i Dilmé](https://ca.wikipedia.org/wiki/Joan_Vila_i_Dilm%C3%A9)| 60 | Zelador |
