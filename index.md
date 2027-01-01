@@ -72,7 +72,7 @@ Podeu fer-nos arribar comentaris o suggeriments de candidats per a l'any 2028 a 
 | 37 | [Josep Borrell i Fontelles](https://ca.wikipedia.org/wiki/Josep_Borrell_i_Fontelles)| 78 | Polític estafat amb informació privilegiada i de curiosa diplomàcia |
 | 38 | [Josep Maria Minguella i Llobet](https://ca.wikipedia.org/wiki/Josep_Maria_Minguella_i_Llobet)| 78 | Representant |
 | 39 | [Neus Soldevila Bartrina](https://ca.wikipedia.org/wiki/La_dol%C3%A7a_Neus)| 78 | Dolça |
-#N/A
+| 40 | [Sebastià d'Arbó](https://ca.wikipedia.org/wiki/Sebasti%C3%A0-Daniel_Arbon%C3%A9s_Subirats)| 78 | Periodista molt esotèric que no està lluny de l'Erich von Däniken que no podem posar a la llista |
 | 41 | [Francesc Andreu Sabadell](https://ca.wikipedia.org/wiki/M%C3%A0gic_Andreu)| 77 | És el millor |
 | 42 | [Salvador Alsius i Clavera](https://ca.wikipedia.org/wiki/Salvador_Alsius_i_Clavera)| 77 | Periodista |
 | 43 | [Juan Roig Alfonso](https://ca.wikipedia.org/wiki/Juan_Roig_Alfonso)| 76 | Empresari carni |
